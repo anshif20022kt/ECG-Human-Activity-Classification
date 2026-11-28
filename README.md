@@ -2,7 +2,7 @@
 
 An interactive dashboard that recognises what a person is doing (sitting, walking, jogging, hand biking or solving maths) from a single-lead ECG recording. It cleans the signal, detects heartbeats, measures heart rate and heart rate variability, classifies the activity with machine learning, and explains the result with simple clinical-style interpretation.
 
-**Live demo:** PASTE_YOUR_LINK_HERE (free hosting, so the first load can take about a minute)
+Live demo:https://ecg-human-activity-classification-gtj9h7vde7cfwwc7xxj2dt.streamlit.app
 
 > This is a student project for education and demonstration. It is not a medical device and must not be used to diagnose or treat any condition.
 
@@ -14,7 +14,7 @@ An interactive dashboard that recognises what a person is doing (sitting, walkin
 
 **Signal preprocessing: raw versus cleaned ECG**
 
-![Preprocessing](docs/images/preprocessing.png)
+![Preprocessing](Screenshot 2026-11-28 at 11.05.30 PM)
 
 **Signal explorer**
 
