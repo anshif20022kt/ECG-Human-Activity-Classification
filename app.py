@@ -341,7 +341,7 @@ with st.sidebar:
     found = find_datasets()
     home = os.path.expanduser("~")
     opts = ["Simulated demo data"] + found
-    choice = st.selectbox("Choose dataset", opts,
+    choice = st.selectbox("Choose dataset", opts, index=1 if found else 0,
                           format_func=lambda p: p if p == opts[0] else "~/" + os.path.relpath(p, home))
     folder = "" if choice == opts[0] else choice
     if not found:
